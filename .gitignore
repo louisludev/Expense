@@ -1,0 +1,15 @@
+# Xcode build output and personal settings
+.DS_Store
+DerivedData/
+build/
+Build/
+**/xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+LocalSigning.xcconfig
+
+# Personal ledgers and local archives
+*.dailyledger
+*.dailyledger/
+.local-archive/
+DailyLedger-GitHub.zip
